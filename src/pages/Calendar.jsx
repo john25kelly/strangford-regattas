@@ -100,8 +100,8 @@ export default function Calendar() {
   }
 
   const csvUrl = normalizeToCsvUrl(SHEET_URL)
-  const MIN = new Date(2026, 0, 1)
-  const MAX = new Date(2026, 11, 1)
+  const MIN = new Date(2027, 0, 1)
+  const MAX = new Date(2027, 11, 1)
 
   const [rows, setRows] = useState([])
   const [loading, setLoading] = useState(false)
@@ -123,7 +123,7 @@ export default function Calendar() {
         }
       }
     } catch (err) {}
-    return new Date(2026, 3, 1)
+    return new Date(2027, 3, 1)
   })
 
   const [selectedEvent, setSelectedEvent] = useState(null)
@@ -307,7 +307,7 @@ export default function Calendar() {
         <div style={{display:'flex',gap:8,alignItems:'center',flexWrap:'wrap'}}>
           <strong className="muted">Jump to month:</strong>
           {Array.from({ length: 12 }).map((_, m) => (
-            <button key={m} type="button" onClick={() => setCurrent(new Date(2026, m, 1))} className="btn-link">{monthTitle(new Date(2026, m, 1))}</button>
+            <button key={m} type="button" onClick={() => setCurrent(new Date(2027, m, 1))} className="btn-link">{monthTitle(new Date(2027, m, 1))}</button>
           ))}
         </div>
       </div>
